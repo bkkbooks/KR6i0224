@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0224/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0224/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 商主天子所問經
+  identifiers:
+    krp: KR6i0224
+    cbeta: T15n0591
+    cbeta_old_id: T15n0591
+    authorityid: CA0002919
+    json_key: T0591
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0591.xml
+    old_id: T15n0591
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0224_000-T.yaml, hash: 'sha256:85773188b905cce154218265ce567ac6dd9cd56f88433ef8a8d4004b0df80571'}
+  - {seq: 1, filename: KR6i0224_001-T.yaml, hash: 'sha256:21cd2b793cd62097ae91cb69b104892e0ab9f89c5f83968f955106a0df8e8d7d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0224_000-T.markers.yaml, hash: 'sha256:e1e1e9dcc45d58af5f9700c92391dd810391e74267ecd9d45953a3dcc31c1469'}
+  - {seq: 1, role: markers, filename: assets/KR6i0224_001-T.markers.yaml, hash: 'sha256:23689e2114119010a5c9065aed69b57afbb502f957f57c9ddeefa4c2174d5a6c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0224_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7536
+  label: 商主天子所問經
+  type: juan
+  level: 1
+hash: sha256:f0ddb74520aa567a73fd0ca3e76d87fc8978d93d1855b74d1592476ac5d2cf6a
