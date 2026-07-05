@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0224_000.yaml, hash: 'sha256:85773188b905cce154218265ce567ac6dd9cd56f88433ef8a8d4004b0df80571'}
-  - {seq: 1, filename: KR6i0224_001.yaml, hash: 'sha256:76c2f9cf2eedb5e40f8e6ac63229f525ac325782b2b87ea3f1850eb420fdb839'}
+  - {seq: 1, filename: KR6i0224_001.yaml, hash: 'sha256:21cd2b793cd62097ae91cb69b104892e0ab9f89c5f83968f955106a0df8e8d7d'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0224_001.markers.yaml, hash: 'sha256:b2ff7b1649ebf0fcfa946f85d9514f56413be20df0754511b42788af930bfaac'}
+  - {seq: 0, role: markers, filename: assets/KR6i0224_000.markers.yaml, hash: 'sha256:9e73cb9fb38ad4efa90f997bb6fce84902904f3f4ae69fbebce6143bea859ac6'}
+  - {seq: 1, role: markers, filename: assets/KR6i0224_001.markers.yaml, hash: 'sha256:ffa0655e178a7f941a0f5d5dd6628d2dd3f2b8274c41d5d6784d07c208287700'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 商主天子所問經
   type: juan
   level: 1
-hash: sha256:663cc03cc5b6d296f969e84b4e6ce09cbab5ab764cfe6428356f13f751da30a3
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f1305d26c8203431693b4a26319def5b915397c939ed16e9f0a18cd3215b4022
